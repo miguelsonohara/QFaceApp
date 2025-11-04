@@ -1,0 +1,4 @@
+config BR2_PACKAGE_RKNN_FACE
+	bool "rknn_face"
+	help
+	  "Build rknn_face library"
